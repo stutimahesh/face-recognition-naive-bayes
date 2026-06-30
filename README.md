@@ -94,13 +94,13 @@ The program displays:
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/Face-Recognition-Naive-Bayes.git
+git clone https://github.com/yourusername/face-recognition-naive-bayes.git
 ```
 
 Move into the project
 
 ```bash
-cd Face-Recognition-Naive-Bayes
+cd face-recognition-naive-bayes
 ```
 
 Install dependencies
@@ -112,6 +112,6 @@ pip install -r requirements.txt
 Run the project
 
 ```bash
-python naive_bayes_faces.py
+python naive_bayes.py
 ```
 
