@@ -115,7 +115,3 @@ Run the project
 python naive_bayes_faces.py
 ```
 
-
----
-
-## ⭐ If you found this project useful, consider giving it a star!
